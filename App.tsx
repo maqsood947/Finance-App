@@ -8,6 +8,7 @@ export type RootStackParamList = {
   AnalysisScreen: undefined;
   ProfileScreen: undefined;
   AddItemsModal: undefined
+  NotificationsScreen: undefined;
 };
 
 export default function App() {

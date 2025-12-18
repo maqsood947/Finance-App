@@ -1,6 +1,5 @@
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import StackNavigation from './StackNavigation';
-import AccountsScreen from '../screens/accounts/Accounts';
 import { Image, Text, View } from 'react-native';
 import { StyleSheet } from 'react-native';
 import AnalysisScreen from '../screens/analysis/Analysis';
@@ -10,11 +9,9 @@ import Categories from '../screens/categories/Categories';
 import ProfileScreen from '../screens/profile/Profile';
 import HeaderRightAvatar from '../components/HeaderRightAvatar';
 import HeaderLeft from '../components/HeaderLeft';
-
-
+import TransactionsScreen from '../screens/accounts/Transactions';
 
 const Tab = createBottomTabNavigator();
-
 function TabNavigation() {
   return (
     <Tab.Navigator
@@ -36,7 +33,7 @@ function TabNavigation() {
       <Tab.Screen name='StackNavigation' component={StackNavigation}
         options={{
           headerRight: () => <HeaderRightAvatar />,
-             headerLeft: ()=> <HeaderLeft/>,
+          headerLeft: () => <HeaderLeft />,
 
           headerTintColor: colors.text.textPrimary,
           headerStyle: { backgroundColor: colors.background.primaryGreen, elevation: 0 },
@@ -67,7 +64,7 @@ function TabNavigation() {
         ),
       }} />
 
-      <Tab.Screen name="Transaction" component={AccountsScreen} options={{
+      <Tab.Screen name="Transaction" component={TransactionsScreen} options={{
         title: 'Transactions',
         tabBarLabel: " ",
         headerShown: true,
@@ -82,7 +79,7 @@ function TabNavigation() {
       }} />
       <Tab.Screen name="Category" component={Categories} options={{
 
-        title: 'Accounts',
+        title: 'Categories',
         tabBarLabel: " ",
         headerShown: true,
         headerTintColor: colors.text.textPrimary,
@@ -110,6 +107,10 @@ function TabNavigation() {
         ),
 
       }} />
+
+
+
+
 
 
     </Tab.Navigator>

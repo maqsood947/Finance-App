@@ -1,4 +1,4 @@
-import { home, notifications } from "ionicons/icons";
+import { car, home, notifications } from "ionicons/icons";
 
 const Images = {
   eye: require('../../assets/images/EyeIcon.png'),
@@ -12,7 +12,15 @@ const Images = {
   category: require('../../assets/images/Category.png'),
   notification: require('../../assets/images/Notification.png'),
   income: require('../../assets/images/Income.png'),
-  expense: require('../../assets/images/Expense.png')
+  expense: require('../../assets/images/Expense.png'),
+  food: require('../../assets/images/Food.png'), 
+  transport: require('../../assets/images/Transport.png'),
+  money: require('../../assets/images/Money.png'),
+  car: require('../../assets/images/Car.png'),
+  salary: require('../../assets/images/Salary.png'),
+  grocery: require('../../assets/images/Grocery.png'),
+  rent: require('../../assets/images/Rent.png'), 
+
 };
 
 export default Images;

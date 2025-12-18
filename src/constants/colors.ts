@@ -12,6 +12,7 @@ const Colors = {
     textSecondary: '#0068FF',
     textTernary: '#0E3E3E',
     textWhite: '#F1FFF3',
+    textBlue:'#0068FF'
   },
 
   blueButtons: {
